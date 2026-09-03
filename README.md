@@ -8,6 +8,7 @@ Currently, I'm developing **MealMap**, a full-stack nutrition planning platform 
 
 ### Frontend
 - React
+- TypeScript
 - JavaScript (ES6+)
 - Tailwind CSS
 - HTML5 & CSS3
